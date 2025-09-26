@@ -1,0 +1,28 @@
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 1rem;
+  background: #f93b8da9;
+  font-family: sans-serif;
+}
+
+.mainCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 32rem;
+  background: rgba(239, 210, 229, 0.534);
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  gap: 1rem;
+}
+
+.mainCard > * {
+  width: 100%;
+}
+
+

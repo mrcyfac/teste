@@ -1,0 +1,10 @@
+.text {
+  flex: 1;
+  margin: 0 0.5rem;
+  word-break: break-word;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
